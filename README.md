@@ -69,6 +69,24 @@ A premium café website concept with an editorial visual identity, menu design a
 
 </div>
 
+
+---
+
+<div align="center">
+
+# 03 — MY CODING JOURNEY
+
+*Every contribution is part of the story.*
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mansisthakur28-web&bg_color=0d1117&color=bb86fc&line=bb86fc&point=ffffff&area=true&hide_border=true" width="100%" />
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" />
+
+</div>
+
+
 <br/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=mansisthakur28-web&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=BB86FC&icon_color=BB86FC&text_color=FFFFFF" />
