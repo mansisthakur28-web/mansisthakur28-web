@@ -126,3 +126,24 @@ A premium café website concept with an editorial visual identity, menu design a
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mansisthakur28-web&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=BB86FC&text_color=FFFFFF" />
 
 </div>
+
+
+---
+
+<div align="center">
+
+# 06 — THAT'S MY STORY
+
+*Still learning. Still building. Still exploring.*
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&pause=1200&color=B68AFF&center=true&vCenter=true&width=550&lines=Code.+Create.+Repeat.;Turning+ideas+into+projects.;The+best+is+still+being+built." />
+
+<br/><br/>
+
+<a href="https://github.com/mansisthakur28-web">
+  <img src="https://img.shields.io/badge/Explore%20My%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
