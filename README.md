@@ -21,6 +21,54 @@ interested in AI, Machine Learning and creative development.
 
 *The numbers behind my coding journey.*
 
+
+---
+
+<div align="center">
+
+# 02 — MY TOP PROJECTS
+
+*The ideas I turned into reality.*
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 01. SARTHAK
+
+**Evidence Intelligence & Application Pre-Scrutiny Platform**
+
+An evidence-linked workspace for document processing, institutional requirement checks, consistency analysis and reviewer decisions.
+
+**Tech:** React · TypeScript · FastAPI · Python · PostgreSQL
+
+[Explore SARTHAK](https://github.com/mansisthakur28-web/SARTHAK)
+
+</td>
+<td width="50%" valign="top">
+
+### 02. AMBER ROOST
+
+**A fictional café website concept**
+
+A premium café website concept with an editorial visual identity, menu design and responsive web experience.
+
+**Focus:** UI Design · Web Development · Visual Design
+
+[View Website](https://amber-roost.vercel.app/)
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+**More experiments. More ideas. More things to build.**
+
+</div>
+
 <br/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=mansisthakur28-web&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=BB86FC&icon_color=BB86FC&text_color=FFFFFF" />
