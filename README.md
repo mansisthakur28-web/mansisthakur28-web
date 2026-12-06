@@ -108,25 +108,6 @@ A premium café website concept with an editorial visual identity, menu design a
 
 </div>
 
----
-
-<div align="center">
-
-# 05 — THE ACHIEVEMENTS
-
-*Milestones from my development journey.*
-
-<img src="https://github-profile-trophy.vercel.app/?username=mansisthakur28-web&theme=discord&no-frame=true&no-bg=true&margin-w=8" width="100%" />
-
-</div>
-<br/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mansisthakur28-web&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=BB86FC&icon_color=BB86FC&text_color=FFFFFF" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mansisthakur28-web&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=BB86FC&text_color=FFFFFF" />
-
-</div>
-
 
 ---
 
