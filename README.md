@@ -113,7 +113,7 @@ A premium café website concept with an editorial visual identity, menu design a
 
 <div align="center">
 
-# 06 — THAT'S MY STORY
+# 05 — THAT'S MY STORY
 
 *Still learning. Still building. Still exploring.*
 
