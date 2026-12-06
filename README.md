@@ -86,6 +86,28 @@ A premium café website concept with an editorial visual identity, menu design a
 
 </div>
 
+---
+
+<div align="center">
+
+# 04 — MY TOOLKIT
+
+*The technologies I use and explore.*
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=python,cpp,js,ts" />
+
+### Development & Database
+
+<img src="https://skillicons.dev/icons?i=react,html,css,fastapi,postgres,git,github" />
+
+### Design & Creative Tools
+
+<img src="https://skillicons.dev/icons?i=figma,ps,pr,ae,canva" />
+
+</div>
+
 
 <br/>
 
